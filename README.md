@@ -18,11 +18,11 @@
 
 ## About Me
 
-I am a second-year **Information Technology Engineering (ITE)** student at the **Syrian Virtual University (SVU)**, focused on **IT Technical Support**, **Windows/Linux & Networking Troubleshooting**, and **Software Development & Automation**.
+a second-year **Information Technology Engineering (ITE)** student at the **Syrian Virtual University (SVU)**, focused on **IT Technical Support**, **Windows/Linux & Networking Troubleshooting**, and **Software Development & Automation**.
 
-- **IT Support & Systems:** Windows 10/11 & Linux CLI troubleshooting, hardware/software & user account setup, OpenVPN split-tunneling, TCP/IP diagnostics, PowerShell & Bash scripting.
-- **Software & Automation:** Python automation & local proxies, JavaScript (ES6+, PWA, WebAssembly), HTML/CSS, C# fundamentals, Git/GitHub workflows, and GitHub Actions CI/CD.
-- **Volunteering:** Team Lead at **IA Team — Digital Voluntary Team (DVT)**, coordinating collaborative engineering & educational projects.
+- **IT Support & Systems:** Windows & Linux troubleshooting, hardware/software & technical support, TCP/IP diagnostics, PowerShell & Bash scripting.
+- **Software & Automation:** Python automation , JavaScript (ES6+, PWA, WebAssembly), HTML/CSS, C# fundamentals, Git/cloudflare workflows, and GitHub Actions CI/CD.
+- **Volunteering:** Team Lead at **IA Team — Digital Voluntary Team (DVT)**, coordinating collaborative engineering & educational open-source projects.
 
 ---
 
