@@ -46,3 +46,11 @@ I am a second-year **Information Technology Engineering (ITE)** student at the *
 - **[Antigravity Per-App VPN (Split Tunnel)](https://github.com/ibrahim4433/ovpn-antigravity-split-tunnel)** — Zero-driver Windows split-tunneling solution (`Python` + `PowerShell` + `OpenVPN`) using Winsock `IP_UNICAST_IF`, 1-click installer/diagnostics, and an automated 29-check test suite.
 - **[Premium Techs AppStore](https://github.com/ibrahim4433/Premium-Tech-appstore)** ([Live Site](https://premiumtechs.linkpc.net/)) — Automated static web portal synchronized via `GitHub Actions` and powered by `Cloudflare Workers` for zero-cost serverless delivery.
 - **[Secure-Static-App-Cloudflare](https://github.com/ibrahim4433/Secure-Static-App-Cloudflare)** — Modular serverless asset distribution portal and edge streaming gateway built with Cloudflare Workers and PWA frontend.
+
+---
+
+## Verified Certifications (University of Michigan — Coursera)
+
+- **[Using Python to Access Web Data](https://www.coursera.org/account/accomplishments/records/8F2BZ3BNFV0W)** — Issued Feb 2026 (`ID: 8F2BZ3BNFV0W`)
+- **[Python Data Structures](https://www.coursera.org/account/accomplishments/records/PT69QT61OA14)** — Issued Dec 2025 (`ID: PT69QT61OA14`)
+- **[Programming for Everybody (Getting Started with Python)](https://www.coursera.org/account/accomplishments/records/HYH8ZP386VB8)** — Issued Nov 2025 (`ID: HYH8ZP386VB8`)
