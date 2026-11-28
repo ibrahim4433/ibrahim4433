@@ -20,14 +20,6 @@
     <img src="https://img.shields.io/badge/Telegram-%40IA__Ibr-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
 </p>
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=ibrahim4433&label=Profile%20Views&color=0072FF&style=for-the-badge" alt="Profile Views" />
-  <a href="https://github.com/ibrahim4433?tab=followers">
-    <img src="https://img.shields.io/github/followers/ibrahim4433?label=Followers&style=for-the-badge&color=0044B5&logo=github&logoColor=white" alt="Followers" />
-  </a>
-</p>
-
 </div>
 
 <!-- ===================== ABOUT ME ===================== -->
