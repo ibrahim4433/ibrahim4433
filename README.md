@@ -25,8 +25,6 @@
 <!-- ===================== ABOUT ME ===================== -->
 ## Who am I?
 
-<img align="right" src="./assets/avatar.webp" width="145" alt="Ibrahim Andraws" />
-
 ```yaml
 name:        "Ibrahim Andraws"
 role:        "IT Engineering Student | IT Support & Software Automation"
